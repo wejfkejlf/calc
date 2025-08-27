@@ -1,0 +1,4 @@
+add_library(arithmetic STATIC add.c sub.c mul.c dur.c)
+include_directories(.)
+cd
+
